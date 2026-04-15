@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Edit",
+      "Bash",
+      "Grep",
+      "Glob"
+    ],
+    "deny": []
+  },
+  "model": "claude-sonnet-4-20250514",
+  "autonomous": {
+    "enabled": true,
+    "auto_approve_tools": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "version": "1.1.2",
+  "release_name": "Oak",
+  "release_code": "oak",
+  "build_date": "2025-01-03",
+  "major": 1,
+  "minor": 1,
+  "patch": 2,
+  "pre_release": null,
+  "agents_count": 19,
+  "commands_count": 48,
+  "stages_count": 5,
+  "hitl_gates_count": 8,
+  "description": "Efficiency and structure release with lean documentation mode, professional language standards, and visual improvements.",
+  "features": [
+    "Complete lean documentation mode with 3-minute generation target",
+    "Comprehensive testing suite for lean mode validation",
+    "Marketing language elimination with direct, functional documentation standards",
+    "Root directory reorganization for professional project structure",
+    "New hero image and improved visual presentation",
+    "Enhanced technical writer agent with language validation",
+    "Advanced documentation command with principles compliance checking",
+    "File-based ideas input supporting .txt, .md, .json, .yaml formats"
+  ]
+}
